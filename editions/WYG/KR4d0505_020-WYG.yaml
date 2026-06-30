@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4d0505/WYG/v1/juan/20
+seq: 20
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 柳待制文集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-11 16:25:56.905366'
+  source:
+    repository: kanripo
+    path: KR4d0505/KR4d0505_020.txt
+hash: sha256:ab2c957ad6103572998b1d8ac6b0df84c7b54cd90aa12ba1957de09765e1af6a

@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR4d0505/WYG/v1/juan/0
+seq: 0
+front:
+  text: 浙等處行中書省叅知政事蘇天爵序欽定四庫全書
+  hash: sha256:4cf69ce7ec4df176eac0c0b0a6969bea9cdb2705f762d2b3cd865ade4f6accad
+  markers:
+  - {type: page-break, offset: 15, content: '', id: KR4d0505_WYG_001-1a, image: WYG1210/WYG1210-0184c.png}
+body:
+  text: 待制集卷一元柳貫撰古詩
+  hash: sha256:36ac0fea0dc5ea4fcd27fb555e7f2727422fb172f8410f9725c990bc4ebaca95
+metadata:
+  title: 柳待制文集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-11 16:25:56.905366'
+  source:
+    repository: kanripo
+    path: KR4d0505/KR4d0505_000.txt
+hash: sha256:1874e7f9369af5f82e6f21c93e1a9f5f6a1f0ebf5bd1e4dd868c930352fc755c

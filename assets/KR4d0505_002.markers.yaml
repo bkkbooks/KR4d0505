@@ -2906,6 +2906,7 @@ markers:
   - {type: line-break, offset: 6049, content: '', id: KR4d0505_SBCK_002-14b12}
   - {type: punctuation, offset: 6054, content: (, id: KR4d0505_krp_002-bkkpn1}
   - {type: variant, offset: 6054, length: 1, content: 去, WYG: ''}
+  - {type: voice, offset: 6054, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 6055, content: ), id: KR4d0505_krp_002-bkkpn2}
   - {type: variant, offset: 6057, length: 1, content: 岩, WYG: 巖}
   - {type: variant, offset: 6063, length: 1, content: 微, WYG: 㣲}
@@ -3421,6 +3422,7 @@ markers:
       ', id: KR4d0505_krp_002-bkkkrnewl425}
   - {type: line-break, offset: 7073, content: '', id: KR4d0505_SBCK_002-17a10}
   - {type: punctuation, offset: 7077, content: (, id: KR4d0505_krp_002-bkkpn3}
+  - {type: voice, offset: 7077, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 7078, content: /, id: KR4d0505_krp_002-bkkpn4}
   - {type: punctuation, offset: 7079, content: ), id: KR4d0505_krp_002-bkkpn5}
   - {type: variant, offset: 7089, length: 1, content: 莭, WYG: 節}
@@ -3652,6 +3654,7 @@ markers:
   - {type: line-break, offset: 7630, content: '', id: KR4d0505_SBCK_002-18b04}
   - {type: punctuation, offset: 7630, content: (, id: KR4d0505_krp_002-bkkpn6}
   - {type: variant, offset: 7630, length: 21, content: 公之草法得扵伯父左丞公而此卷作扵廬山太平宫, WYG: ''}
+  - {type: voice, offset: 7630, length: 21, name: note, id: n3}
   - {type: substitution, offset: 7635, original: 扵, replacement: 于, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20172}}
   - {type: punctuation, offset: 7641, content: /, id: KR4d0505_krp_002-bkkpn7}
   - {type: variant, offset: 7643, length: 1, content: 卷, SBCK: 􅃃}
@@ -4041,6 +4044,7 @@ markers:
   - {type: line-break, offset: 8470, content: '', id: KR4d0505_SBCK_002-20b01}
   - {type: indent, offset: 8470, content: 　　　, id: KR4d0505_krp_002-bkkind91}
   - {type: punctuation, offset: 8473, content: (, id: KR4d0505_krp_002-bkkpn9}
+  - {type: voice, offset: 8473, length: 7, name: note, id: n4}
   - {type: variant, offset: 8477, length: 1, content: 是, WYG: 此}
   - {type: punctuation, offset: 8480, content: ), id: KR4d0505_krp_002-bkkpn10}
   - {type: 'kr:newline', offset: 8480, content: '
@@ -4282,6 +4286,7 @@ markers:
       ', id: KR4d0505_krp_002-bkkkrnewl536}
   - {type: line-break, offset: 8953, content: '', id: KR4d0505_SBCK_002-21b04}
   - {type: punctuation, offset: 8954, content: (, id: KR4d0505_krp_002-bkkpn11}
+  - {type: voice, offset: 8954, length: 1, name: note, id: n5}
   - {type: punctuation, offset: 8955, content: ), id: KR4d0505_krp_002-bkkpn12}
   - {type: variant, offset: 8957, length: 1, content: 別, WYG: 别}
   - {type: variant, offset: 8960, length: 1, content: 懷, WYG: 懐}
@@ -4463,6 +4468,7 @@ markers:
   - {type: substitution, offset: 9348, original: 寕, replacement: 寧, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16282}}
   - {type: variant, offset: 9349, length: 1, content: 負, SBCK: 􅀒}
   - {type: punctuation, offset: 9352, content: (, id: KR4d0505_krp_002-bkkpn13}
+  - {type: voice, offset: 9352, length: 1, name: note, id: n6}
   - {type: punctuation, offset: 9353, content: ), id: KR4d0505_krp_002-bkkpn14}
   - {type: 'kr:newline', offset: 9361, content: '
 
@@ -4518,6 +4524,7 @@ markers:
       ', id: KR4d0505_krp_002-bkkkrnewl565}
   - {type: line-break, offset: 9461, content: '', id: KR4d0505_SBCK_002-22b07}
   - {type: punctuation, offset: 9472, content: (, id: KR4d0505_krp_002-bkkpn15}
+  - {type: voice, offset: 9472, length: 1, name: note, id: n7}
   - {type: punctuation, offset: 9473, content: ), id: KR4d0505_krp_002-bkkpn16}
   - {type: 'kr:newline', offset: 9481, content: '
 
@@ -4575,4 +4582,4 @@ markers:
 
       ', id: KR4d0505_krp_002-bkkkrnewl571}
   back: []
-hash: sha256:6c5153984609cabc3c22dcd843d13ca690439779c7a89fb3dad0c8b63c9811d5
+hash: sha256:bd4ec7920946c8e98ba10765221710f7117e35bcb2c37bcd2366276648f46e7b
